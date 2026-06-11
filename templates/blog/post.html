@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}{{ post.titulo }}{% endblock %}
+
+{% block content %}
+<div class="post-detail">
+    <article>
+        <h2>{{ post.titulo }}</h2>
+        <p class="post-meta">Por: {{ post.autor }}</p>
+        <div class="post-content">
+            {{ post.conteudo }}
+        </div>
+        <div class="post-actions">
+            <a href="{{ url_for('blog.index') }}" class="btn">Voltar</a>
+        </div>
+    </article>
+</div>
+{% endblock %}

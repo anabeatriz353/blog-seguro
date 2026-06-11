@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Acesso Negado{% endblock %}
+
+{% block content %}
+<div class="post-detail">
+    <article>
+        <h2>403 - Acesso Negado</h2>
+        <p>Você não tem permissão para acessar esta página ou realizar esta ação.</p>
+        <div class="post-actions">
+            <a href="{{ url_for('blog.index') }}" class="btn">Voltar ao início</a>
+        </div>
+    </article>
+</div>
+{% endblock %}
